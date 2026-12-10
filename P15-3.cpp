@@ -12,7 +12,7 @@ const int NUM_BALLS = 75;
 void randomize(int arr[], int size);
 void makeCard(int card[][SIZE]);
 void printCard(int card[][SIZE]);
-
+ 
 char bingoLetter(int number); 
 bool onCard(int card[][SIZE], int number);
 
