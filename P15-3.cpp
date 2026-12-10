@@ -14,7 +14,7 @@ void makeCard(int card[][SIZE]);
 void printCard(int card[][SIZE]);
  
 char bingoLetter(int number); 
-bool onCard(int card[][SIZE], int number);
+bool onCard(int card[][SIZE], int number); 
 
 int main()
 {
